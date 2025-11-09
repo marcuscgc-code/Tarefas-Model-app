@@ -1,0 +1,24 @@
+// Todo componente é uma função que retorna um JSX
+
+import { useState } from "react";
+
+// no return so pode retorna um elemento que fique em volto de todos os outros
+function State() {	
+  //  State (Estado) é uam variavel. Quando voce altera o state, voce atualiza o seu componente, voce atualiza a pagina.
+  //criar uma variavel que é uma lista . Isso é hook, que é uma função que retorna um array com dois elementos. O primeiro é o estado, o segundo é a função para atualizar o estado.
+  //state faz com que a funcao seja atualizada.
+  const [message, setMessage] = useState("ola mundo!");
+  
+//jsx é uma mistura de javascript e html
+  return (
+    <div>
+<h1>{message}</h1>
+<button onClick={() => {
+  setMessage("Ola, foi clickado");
+}}>Mudar mensagem</button>
+    </div>
+    // consegue usar javascript dentro
+    
+  );
+}
+
